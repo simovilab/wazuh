@@ -17,7 +17,7 @@ Se modifican las variables de la línea anterior según corresponda:
 ```bash
 WAZUH_MANAGER='10.20.200.106'  # IP de servidor
 WAZUH_AGENT_GROUP='default'    # Grupos del agente
-WAZUH_AGENT_NAME='docker-siua' # Nobmre del agente
+WAZUH_AGENT_NAME='docker-siua' # Nombre del agente
 ```
 
 Si presenta error por dependencias, se puede usar en Linux
