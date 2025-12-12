@@ -12,6 +12,14 @@ Instalación del agente con el grupo por defecto
 wget https://packages.wazuh.com/4.x/apt/pool/main/w/wazuh-agent/wazuh-agent_4.14.1-1_amd64.deb && WAZUH_MANAGER='10.20.200.106' WAZUH_AGENT_GROUP='default' WAZUH_AGENT_NAME='docker-siua' dpkg -i ./wazuh-agent_4.14.1-1_amd64.deb
 ```
 
+Se modifican las variables de la línea anterior según corresponda:
+
+```bash
+WAZUH_MANAGER='10.20.200.106'  # IP de servidor
+WAZUH_AGENT_GROUP='default'    # Grupos del agente
+WAZUH_AGENT_NAME='docker-siua' # Nobmre del agente
+```
+
 Si presenta error por dependencias, se puede usar en Linux
 
 ```bash

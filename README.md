@@ -164,7 +164,7 @@ Requiere certificados válidos (Let’s Encrypt, ACME u otros).
 
 # 🖥️ **Agentes Wazuh**
 
-Para implementación del agente Wazuh consultar el direcotio wazuh-agent:
+Para implementación del agente Wazuh consultar el directorio wazuh-agent:
 
 # 🛠️ **Comandos Útiles de Administración**
 
