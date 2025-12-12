@@ -19,10 +19,10 @@ Incluye base de datos, servidor, interfaz web.
 | **Wazuh Agent**     | 4.14.1  | Agente avanzado para monitoreo del host |
 
 ---
+
 <img src="./diagramas/wazuh-docker.png" alt="Diagrama Wazuh Docker" width=80%>
 
 ---
-
 
 # 🔌 **Mapa de Puertos**
 
@@ -33,7 +33,7 @@ Incluye base de datos, servidor, interfaz web.
 | **514**   | UDP       | Syslog                              |
 | **55000** | TCP       | Wazuh server API                    |
 | **9200**  | TCP       | Wazuh indexer API                   |
-| **7443**   | TCP       | Interfaz Web (HTTP)                 |
+| **7443**  | TCP       | Interfaz Web (HTTP)                 |
 
 ---
 
@@ -75,15 +75,20 @@ Todos los volúmenes persisten automáticamente entre reinicios.
 ```bash
 git clone https://github.com/rsol9000/wazuh-docker.git
 cd zabbix-stack
-````
+```
+
 ---
+
 ## **3. Generar los certificados auto-firmados para la comunicación entre contenedores de los 3 componentes de Wazuh**
 
 ```bash
 docker compose -f generate-indexer-certs.yml run --rm generator
-````
+```
+
 - **Los certificados se generan en ./config/wazuh_indexer_ssl_certs/**
+
 ---
+
 ## **4. Configurar variables de entorno**
 
 ```bash
@@ -112,6 +117,7 @@ DASHBOARD_USERNAME=kibanaserver
 DASHBOARD_PASSWORD=kibanaserver
 CERTS_VOLUMEN=zabbix-stack00_zabbix_certificados
 ```
+
 ---
 
 # ▶️ **Despliegue**
@@ -119,6 +125,7 @@ CERTS_VOLUMEN=zabbix-stack00_zabbix_certificados
 ```bash
 docker-compose up -d
 ```
+
 ---
 
 Comprobar estado:
@@ -137,48 +144,27 @@ docker-compose logs -f wazuh.manager
 
 # 🌐 **Acceso a la Interfaz Web**
 
+Por el momento solo acceso privado
+
 | Protocolo | URL                          |
 | --------- | ---------------------------- |
-| **HTTPS** | `https://<IP-SERVIDOR>:7443` |
+| **HTTPS** | `https://<IP-SERVIDOR>:6443` |
 
 ---
 
 # 🔐 **Habilitar HTTPS**
 
 ```bash
-cp ssl/cert.pem ssl/key.pem ./certificates/
-docker-compose restart zabbix-web
+PENDIENTE
 ```
 
 Requiere certificados válidos (Let’s Encrypt, ACME u otros).
 
 ---
 
-# 🖥️ **Agentes Zabbix**
+# 🖥️ **Agentes Wazuh**
 
-El stack incluye **Zabbix Agent2 local**.
-Para agentes remotos:
-
-```bash
-ZabbixServer=<SERVER_IP>
-ZabbixServerActive=<SERVER_IP>
-```
-
-Ideal para servidores Linux, contenedores o equipos remotos.
-
----
-
-# 📡 **Monitoreo por SNMP Traps**
-
-El receptor escucha en **UDP 162**.
-
-Ejemplo para routers/switches:
-
-```
-snmp-server host <ZABBIX_SERVER_IP> traps version 2c public
-```
-
----
+Para implementación del agente Wazuh consultar el direcotio wazuh-agent:
 
 # 🛠️ **Comandos Útiles de Administración**
 
@@ -189,11 +175,8 @@ docker-compose ps
 # Logs globales
 docker-compose logs -f
 
-# Backup de la base de datos
-docker-compose exec postgres pg_dump -U $POSTGRES_USER zabbix > backup.sql
-
-# Reinicio de servicios
-docker-compose restart zabbix-server
+# Reinicio de servicio en sistemas Lunix basados en debian
+systemctl restart wazuh-agent.service
 
 # Bajar el stack completo
 docker-compose down
@@ -211,12 +194,3 @@ docker-compose down
 - Mantener las imágenes de Docker actualizadas
 
 ---
-
-# 📝 **Notas de Versión**
-
-- **Zabbix 7.4.6** — Versión LTS estable
-- **PostgreSQL 17.6** — Óptimo para cargas intensivas
-- **Agent2** — Mejor capacidad para contenedores, plugins modernos
-
----
-
