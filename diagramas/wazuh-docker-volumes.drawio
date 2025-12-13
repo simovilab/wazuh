@@ -1,0 +1,112 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram name="Página-1" id="1yqxrDxzGqK1wqlS9fcN">
+    <mxGraphModel dx="2844" dy="1668" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-1" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="910" y="130" width="810" height="530" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-2" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-1">
+          <mxGeometry width="810" height="530" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-1">
+          <mxGeometry x="110" y="86" width="510" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-4" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Volumenes de Datos&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-1">
+          <mxGeometry x="252.45000000000005" y="107.47539010708823" width="130" height="22.947475777664465" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-5" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;p&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - wazuh-dashboard-config:/usr/share/wazuh-dashboard/data/wazuh/config&lt;/p&gt;&lt;p&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - wazuh-dashboard-custom:/usr/share/wazuh-dashboard/plugins/wazuh/public/assets/custom&lt;/p&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fixDash=0;container=0;autosize=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-1">
+          <mxGeometry x="100" y="140.63" width="570" height="69.37" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-6" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/databases.svg;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-1">
+          <mxGeometry x="210" y="92.94511050592945" width="38.2457929627741" height="37.480877103518615" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-7" value="" style="group" vertex="1" connectable="0" parent="SmGlRy-Jcr5P5I1772QT-1">
+          <mxGeometry x="50" y="240" width="710" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-8" value="&lt;p style=&quot;text-align: left;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_indexer_ssl_certs/wazuh.dashboard.pem:/usr/share/wazuh-dashboard/certs/wazuh-dashboard.pem&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_indexer_ssl_certs/wazuh.dashboard-key.pem:/usr/share/wazuh-dashboard/certs/wazuh-dashboard-key.pem&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_indexer_ssl_certs/root-ca.pem:/usr/share/wazuh-dashboard/certs/root-ca.pem&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_dashboard/opensearch_dashboards.yml:/usr/share/wazuh-dashboard/config/opensearch_dashboards.yml&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_dashboard/wazuh.yml:/usr/share/wazuh-dashboard/data/wazuh/config/wazuh.yml&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-7">
+          <mxGeometry x="-10" width="710" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-9" value="" style="image;html=1;image=img/lib/clip_art/general/Empty_Folder_128x128.png;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-7">
+          <mxGeometry x="160" y="14.99957446808503" width="50" height="34.74478723404256" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-10" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Bind Mounts&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-7">
+          <mxGeometry x="200" y="14.999574468085058" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-11" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;Wazuh Dashboard&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-1">
+          <mxGeometry x="275" y="20" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-12" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="130" y="130" width="730" height="480.88" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-13" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-12">
+          <mxGeometry width="730" height="480.88" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-14" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-12">
+          <mxGeometry x="30" y="82.29999999999995" width="670" height="252.6" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-15" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_indexer_ssl_certs/root-ca.pem:/usr/share/wazuh-indexer/config/certs/root-ca.pem&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_indexer_ssl_certs/wazuh.indexer-key.pem:/usr/share/wazuh-indexer/config/certs/wazuh.indexer.key&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_indexer_ssl_certs/wazuh.indexer.pem:/usr/share/wazuh-indexer/config/certs/wazuh.indexer.pem&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_indexer_ssl_certs/admin.pem:/usr/share/wazuh-indexer/config/certs/admin.pem&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_indexer_ssl_certs/admin-key.pem:/usr/share/wazuh-indexer/config/certs/admin-key.pem&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_indexer/wazuh.indexer.yml:/usr/share/wazuh-indexer/config/opensearch.yml&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_indexer/internal_users.yml:/usr/share/wazuh-indexer/config/opensearch-security/internal_users.yml&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fixDash=0;container=0;autosize=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-12">
+          <mxGeometry x="20" y="139.18999999999994" width="660" height="205.71" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-16" value="" style="image;html=1;image=img/lib/clip_art/general/Empty_Folder_128x128.png;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-12">
+          <mxGeometry x="265" y="99.68999999999994" width="50" height="34.74478723404256" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-17" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Bind Mounts&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-12">
+          <mxGeometry x="305" y="102.06000000000006" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-18" value="" style="group" vertex="1" connectable="0" parent="SmGlRy-Jcr5P5I1772QT-12">
+          <mxGeometry x="150" y="350" width="360" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-19" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-18">
+          <mxGeometry x="10" width="350" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-20" value="&lt;p style=&quot;text-align: left;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - wazuh-indexer-data:/var/lib/wazuh-indexer&lt;/p&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-18">
+          <mxGeometry y="60.430000000000064" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-21" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Volumenes de Datos&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-18">
+          <mxGeometry x="132.45" y="19.690279601158863" width="130" height="22.947475777664465" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-22" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/databases.svg;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-18">
+          <mxGeometry x="90" y="5.160000000000082" width="38.2457929627741" height="37.480877103518615" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-23" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;Wazuh Indexer&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-12">
+          <mxGeometry x="210" y="30" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-24" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="120" y="670" width="690" height="670" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-25" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-24">
+          <mxGeometry width="690" height="669.9999999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-26" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-24">
+          <mxGeometry x="170" y="68.03076923076922" width="390" height="333.96923076923076" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-27" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Volumenes de Datos&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-24">
+          <mxGeometry x="312.45" y="90.1669405719217" width="130" height="23.653551955438754" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-28" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;p&gt;&lt;font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;line-height: 80%;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; -&lt;/font&gt;&lt;/span&gt;&lt;font style=&quot;line-height: 80%;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;wazuh_api_configuration:/var/ossec/api/configuration&lt;/font&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;line-height: 80%;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - wazuh_etc:/var/ossec/etc&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;line-height: 80%;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - wazuh_logs:/var/ossec/logs&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;line-height: 80%;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - wazuh_queue:/var/ossec/queue&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;line-height: 80%;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - wazuh_var_multigroups:/var/ossec/var/multigroups&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;line-height: 80%;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - wazuh_integrations:/var/ossec/integrations&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;line-height: 80%;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - wazuh_active_response:/var/ossec/active-response/bin&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;line-height: 80%;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - wazuh_agentless:/var/ossec/agentless&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;line-height: 80%;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - wazuh_wodles:/var/ossec/wodles&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;line-height: 80%;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - filebeat_etc:/etc/filebeat&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;line-height: 80%;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - filebeat_var:/var/lib/filebeat&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;line-height: 80%;&quot;&gt;&lt;font&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;br&gt;&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fixDash=0;container=0;autosize=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-24">
+          <mxGeometry x="160" y="124.34199191935048" width="410" height="283.842623465265" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-29" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/databases.svg;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-24">
+          <mxGeometry x="270" y="75.18957544457342" width="38.2457929627741" height="37.480877103518615" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-30" value="" style="group" vertex="1" connectable="0" parent="SmGlRy-Jcr5P5I1772QT-24">
+          <mxGeometry x="100" y="422.6153846153846" width="500" height="216.46153846153845" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-31" value="&lt;p style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;line-height: 8px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;- ./config/wazuh_indexer_ssl_certs/root-ca-manager.pem:/etc/ssl/root-ca.pem&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;line-height: 8px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_indexer_ssl_certs/wazuh.manager.pem:/etc/ssl/filebeat.pem&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;line-height: 8px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_indexer_ssl_certs/wazuh.manager-key.pem:/etc/ssl/filebeat.key&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;line-height: 8px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; - ./config/wazuh_cluster/wazuh_manager.conf:/wazuh-config-mount/etc/ossec.conf&lt;/font&gt;&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-30">
+          <mxGeometry width="500" height="216.46153846153845" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-32" value="" style="image;html=1;image=img/lib/clip_art/general/Empty_Folder_128x128.png;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-30">
+          <mxGeometry x="160" y="15.461099836333798" width="50" height="35.813857610474635" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-33" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Bind Mounts&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-30">
+          <mxGeometry x="200" y="15.461099836333828" width="130" height="30.92307692307692" as="geometry" />
+        </mxCell>
+        <mxCell id="SmGlRy-Jcr5P5I1772QT-34" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;Wazuh Manager&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="SmGlRy-Jcr5P5I1772QT-24">
+          <mxGeometry x="220" y="20" width="260" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
